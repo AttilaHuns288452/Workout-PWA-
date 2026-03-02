@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Gains – Install Instructions</title>
+<style>
+body{font-family:system-ui,sans-serif;background:#080808;color:#f0f0f0;max-width:600px;margin:0 auto;padding:2rem 1rem;}
+h1{color:#e8ff47;font-size:2rem;margin-bottom:.25rem;}
+h2{color:#47c5ff;font-size:1.1rem;margin:1.5rem 0 .5rem;}
+p,li{color:#aaa;line-height:1.7;font-size:.95rem;}
+ol{padding-left:1.2rem;}
+li{margin-bottom:.4rem;}
+code{background:#1e1e1e;padding:.15rem .4rem;border-radius:4px;color:#e8ff47;font-size:.85rem;}
+.step{background:#111;border:1px solid #222;border-radius:10px;padding:1rem;margin-bottom:.75rem;}
+.tag{display:inline-block;padding:.15rem .5rem;border-radius:100px;font-size:.75rem;font-weight:700;}
+.ios{background:#001a2a;color:#47c5ff;border:1px solid #47c5ff;}
+.android{background:#1a1200;color:#e8ff47;border:1px solid #e8ff47;}
+</style>
+</head>
+<body>
+<h1>Gains PWA</h1>
+<p>Follow the steps below to install this as an app on your phone.</p>
+
+<h2><span class="tag ios">iPhone / iOS — Safari</span></h2>
+<div class="step">
+<ol>
+  <li>Upload all files to <strong>GitHub Pages</strong> or <strong>Netlify</strong> (see below)</li>
+  <li>Open the URL in <strong>Safari</strong></li>
+  <li>Tap the <strong>Share</strong> button (box with arrow) at the bottom</li>
+  <li>Scroll down and tap <strong>"Add to Home Screen"</strong></li>
+  <li>Tap <strong>Add</strong> — the Gains icon will appear on your home screen</li>
+  <li>Always open from the home screen icon for offline use</li>
+</ol>
+</div>
+
+<h2><span class="tag android">Android — Chrome</span></h2>
+<div class="step">
+<ol>
+  <li>Upload all files to GitHub Pages or Netlify (see below)</li>
+  <li>Open the URL in <strong>Chrome</strong></li>
+  <li>Tap the <strong>3-dot menu</strong> (top right)</li>
+  <li>Tap <strong>"Add to Home Screen"</strong> or <strong>"Install App"</strong></li>
+  <li>Tap <strong>Install</strong></li>
+</ol>
+</div>
+
+<h2>Free Hosting Options</h2>
+<div class="step">
+<p><strong>Option A — Netlify Drop (1 minute, easiest)</strong></p>
+<ol>
+  <li>Go to <code>netlify.com/drop</code> on your laptop</li>
+  <li>Drag the entire <code>gains-pwa</code> folder onto the page</li>
+  <li>You get a free URL like <code>https://random-name.netlify.app</code></li>
+  <li>Open that on your phone and install</li>
+</ol>
+</div>
+<div class="step">
+<p><strong>Option B — GitHub Pages (free, permanent)</strong></p>
+<ol>
+  <li>Create a free account at <code>github.com</code></li>
+  <li>Create a new <strong>public</strong> repository named <code>gains</code></li>
+  <li>Upload all 5 files from this folder</li>
+  <li>Go to Settings → Pages → Source → main branch → Save</li>
+  <li>Your app is live at <code>https://yourusername.github.io/gains</code></li>
+</ol>
+</div>
+
+<h2>Files in this folder</h2>
+<div class="step">
+<ul>
+  <li><code>index.html</code> — the entire app</li>
+  <li><code>manifest.json</code> — makes it installable</li>
+  <li><code>sw.js</code> — enables offline use</li>
+  <li><code>icon-192.png</code> — home screen icon</li>
+  <li><code>icon-512.png</code> — high-res icon</li>
+</ul>
+</div>
+
+<p style="margin-top:2rem;font-size:.8rem;color:#444;">All data stored locally on your device. Export regularly to back up.</p>
+</body>
+</html>
