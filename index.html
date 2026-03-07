@@ -788,7 +788,8 @@ function saveRenameEx(eid,tid,gid){
 }
 
 function addExercise(tid,gid){
- var inp = document.getElementById('add-inp-' + gid) || document.getElementById('dtadd-' + gid);
+  // Works for both workout tab (add-inp-) and More tab (dtadd-)
+  var inp=document.getElementById('add-inp-'+gid)||document.getElementById('dtadd-'+gid);
   if(!inp)return;
   var name=inp.value.trim();
   if(!name){toast('Enter a name','err');return;}
